@@ -179,7 +179,7 @@
     "@pierre/diffs": "catalog:",
     "@standard-schema/spec": "1.0.0",
     "chokidar": "4.0.3",
-    "glob": "13.0.5",
+    "glob": "14.0.6",
     "minimatch": "10.2.6",
     "partial-json": "0.1.7",
     "xdg-basedir": "5.1.0",
